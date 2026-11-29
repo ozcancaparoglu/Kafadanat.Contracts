@@ -14,4 +14,6 @@ public static class RoutingKeys
     public const string UsernameChanged      = "auth.username.changed";
     public const string GameRewardEarned     = "prediction.game.reward";
     public const string LeaderboardRewardEarned = "wallet.leaderboard.reward";
+    // Under wallet.* so the binding Wallet already has catches it; Auth publishes it, Wallet is the only consumer.
+    public const string InviteRegistered     = "wallet.invite.registered";
 }
