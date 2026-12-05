@@ -12,7 +12,8 @@ public static class RoutingKeys
     public const string PredictionReady      = "prediction.ready";
     public const string UserDeleted          = "wallet.user.deleted";
     public const string UsernameChanged      = "auth.username.changed";
-    public const string GameRewardEarned     = "prediction.game.reward";
+    // Under wallet.* so the binding Wallet already has catches it (it was prediction.game.reward, which no queue binds; nothing published it).
+    public const string GameRewardEarned     = "wallet.game.reward";
     public const string LeaderboardRewardEarned = "wallet.leaderboard.reward";
     // Under wallet.* so the binding Wallet already has catches it; Auth publishes it, Wallet is the only consumer.
     public const string InviteRegistered     = "wallet.invite.registered";
