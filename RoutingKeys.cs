@@ -6,6 +6,8 @@ public static class RoutingKeys
     public const string RaceResultsImported  = "racedata.results.imported";
     // Next-day race cards for Sicilimiz; under racedata.* so Prediction's existing binding catches it.
     public const string RaceCardSnapshot     = "racedata.card.snapshot";
+    // A race closed without a result; under racedata.* so Prediction's existing binding catches it.
+    public const string RaceNoContest        = "racedata.race.nocontest";
     public const string EngineRunRequested   = "prediction.run.requested";
     public const string EngineRunCompleted   = "prediction.run.completed";
     public const string RunSettled           = "wallet.run.settled";
